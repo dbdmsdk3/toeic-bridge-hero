@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TOEIC Bridge - 국제 공인 영어시험</title>
+<!-- YBM 공용 글꼴 (주니어 메인과 같은 파일: A2Z, Pretendard 포함) -->
+<link rel="stylesheet" href="https://upsisa.ybmnet.co.kr/platform/design_ybmnet_co_kr/resources/css/font.css" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<!-- 메인 클래스: 이 화면의 모든 스타일은 .junior_bridge_NEW 안에서만 적용됨
+     (서버 페이지에 옮겨도 다른 영역 스타일과 섞이지 않음) -->
+<div class="junior_bridge_NEW">
+  <!-- 배경 장식: 뷰포트에 고정되어 화면 크기와 상관없이 항상 풀스크린으로 깔림 -->
+  <div class="content-bg" aria-hidden="true">
+    <div class="bg-orbit">
+      <div class="bg-blob blob-top">
+        <img src="assets/ellipse-11.svg" alt="" />
+      </div>
+      <div class="bg-blob blob-bottom">
+        <img src="assets/ellipse-10.svg" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- 로고: 뷰포트 기준 고정, 스크롤/화면 크기와 무관하게 항상 같은 자리에 표시 -->
+  <img class="top-badge" src="assets/logo-badge.png" alt="4 Skills Measured" />
+  <img class="top-logo" src="assets/logo-wordmark-black.svg" alt="TOEIC Bridge" />
+
+  <div class="content">
+  <section class="intro">
+    <header class="intro-txt">
+      <h1 class="intro-tit">
+        <span>TOEIC 스타터를 위한</span>
+        <span>국제 공인 영어시험</span>
+      </h1>
+      <p class="intro-sub">
+        &ldquo;Discover a better way to measure foundational English proficiency using our four-skills assessment.&rdquo;
+      </p>
+    </header>
+
+    <div class="intro-lec-list">
+      <aside class="intro-info">
+        <p class="info-tit">국제 공인 영어시험 방법을 확인하세요</p>
+        <img class="info-img" src="assets/info-table.png" alt="영어시험 영역별 안내 표" />
+      </aside>
+
+      <div class="intro-lec-wrap">
+        <div class="intro-lec-row">
+          <!-- 링크: 이동할 주소는 href 에 넣기 (새 창으로 열림) -->
+          <a class="intro-lec y-c" href="#" target="_blank" rel="noopener noreferrer">
+            <div class="lec-top">
+              <span class="lec-badge">듣기 · 읽기 시험</span>
+              <img class="lec-link" src="assets/icon-arrow.svg" alt="" />
+            </div>
+            <div class="lec-body">
+              <img class="lec-logo" src="assets/logo-wordmark-white.svg" alt="TOEIC Bridge" />
+              <div class="lec-skill">
+                <!-- 아이콘은 카드에 한 벌만 둠: 호버해도 자리는 그대로, 색만 바뀜 -->
+                <span class="skill-icon skill-listening" role="img" aria-label="듣기"></span>
+                <span class="skill-icon skill-reading" role="img" aria-label="읽기"></span>
+              </div>
+            </div>
+
+            <!-- 호버 시 나타나는 오버레이 (말하기·쓰기 카드와 같은 구성) -->
+            <div class="lec-back">
+              <div class="lec-top">
+                <span class="lec-badge">듣기 · 읽기 시험</span>
+                <img class="lec-link" src="assets/hover-icon-arrow.svg" alt="" />
+              </div>
+              <div class="lec-body">
+                <p class="lec-back-tit">
+                  <span>Listening and</span>
+                  <span>Reading Tests</span>
+                </p>
+              </div>
+            </div>
+          </a>
+
+          <a class="intro-lec o-c" href="#" target="_blank" rel="noopener noreferrer">
+            <div class="lec-top">
+              <span class="lec-badge">말하기 · 쓰기 시험</span>
+              <img class="lec-link" src="assets/icon-arrow.svg" alt="" />
+            </div>
+            <div class="lec-body">
+              <img class="lec-logo logo-sub" src="assets/logo-wordmark-white-sub.svg" alt="TOEIC Bridge Speaking and Writing tests" />
+              <div class="lec-skill">
+                <span class="skill-icon skill-speaking" role="img" aria-label="말하기"></span>
+                <span class="skill-icon skill-writing" role="img" aria-label="쓰기"></span>
+              </div>
+            </div>
+
+            <!-- 호버 시 나타나는 오버레이 (피그마 node 208:1185) -->
+            <div class="lec-back">
+              <div class="lec-top">
+                <span class="lec-badge">말하기 · 쓰기 시험</span>
+                <img class="lec-link" src="assets/hover-icon-arrow.svg" alt="" />
+              </div>
+              <div class="lec-body">
+                <p class="lec-back-tit">
+                  <span>Speaking and</span>
+                  <span>Writing Tests</span>
+                </p>
+              </div>
+            </div>
+          </a>
+        </div>
+
+        <a class="intro-bn" href="#" target="_blank" rel="noopener noreferrer">
+          <img class="i-bn" src="assets/bn.png" alt="2027 호주오픈 기아 볼키즈 선발, 영어 능력 평가 전형 TOEIC Bridge 필수 응시(중복 응시 가능), 응시 기회 1차 6월 20일(토), 응시 기회 2차 8월 29일(토)" />
+        </a>
+      </div>
+    </div>
+  </section>
+  </div>
+</div>
+<!-- //junior_bridge_NEW -->
+</body>
+</html>
